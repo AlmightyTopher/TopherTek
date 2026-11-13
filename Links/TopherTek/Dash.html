@@ -3,170 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
-    <title>Dashboard - TopherTek</title>
+    <title>Private Dashboard - TopherTek</title>
     <link rel="stylesheet" href="/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
 </head>
 <body>
     <canvas id="matrix-bg"></canvas>
     <div id="header"></div>
-
-    <main class="dashboard-container">
-        <h1 data-aos="fade-in">Dashboard <span>TopherTek</span></h1>
-        <div class="services-grid">
-            <a href="http://audiobookshelf.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="service-icon-wrapper">
-                    <img src="https://iconduck.com/icons/252885/audiobookshelf" alt="Audiobookshelf" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Audiobookshelf</h3>
-                    <p>Self-hosted audiobook and podcast server.</p>
-                </div>
-            </a>
-            <a href="http://homarr.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="200">
-                <div class="service-icon-wrapper">
-                    <img src="https://iconduck.com/icons/252947/homarr" alt="Homarr" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Homarr</h3>
-                    <p>A simple and lightweight homepage for your server.</p>
-                </div>
-            </a>
-            <a href="http://authme.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="300">
-                <div class="service-icon-wrapper">
-                    <img src="https://raw.githubusercontent.com/wizarrrr/wizarr/master/apps/wizarr-frontend/src/assets/img/wizard.png" alt="Wizarr" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Wizarr</h3>
-                    <p>Automatic user invitation system for Plex and Jellyfin.</p>
-                </div>
-            </a>
-            <a href="http://jellyfin.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="400">
-                <div class="service-icon-wrapper">
-                    <img src="https://iconduck.com/icons/14121/jellyfin" alt="Jellyfin" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Jellyfin</h3>
-                    <p>The Free Software Media System.</p>
-                </div>
-            </a>
-            <a href="http://jellyseerr.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="500">
-                <div class="service-icon-wrapper">
-                    <img src="https://iconduck.com/icons/252954/jellyseerr" alt="Jellyseerr" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Jellyseerr</h3>
-                    <p>A request management and media discovery tool.</p>
-                </div>
-            </a>
-            <a href="http://radarr.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="600">
-                <div class="service-icon-wrapper">
-                     <img src="https://iconduck.com/icons/252998/radarr" alt="Radarr" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Radarr</h3>
-                    <p>A movie collection manager for Usenet and BitTorrent users.</p>
-                </div>
-            </a>
-             <a href="http://audiobookrequest.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="700">
-                <div class="service-icon-wrapper">
-                    <img src="https://www.flaticon.com/free-icon/audiobook_3782175" alt="AudiobookRequest" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>AudiobookRequest</h3>
-                    <p>Request audiobooks for your collection.</p>
-                </div>
-            </a>
-            <a href="http://autobrr.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="800">
-                <div class="service-icon-wrapper">
-                     <img src="https://iconduck.com/icons/252883/autobrr" alt="AutoBrr" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>AutoBrr</h3>
-                    <p>The modern autodl-irssi replacement.</p>
-                </div>
-            </a>
-            <a href="http://dozzle.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="900">
-                <div class="service-icon-wrapper">
-                     <img src="https://dozzle.dev/logo.svg" alt="Dozzle" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Dozzle</h3>
-                    <p>A small lightweight application with a web based interface to monitor Docker logs.</p>
-                </div>
-            </a>
-            <a href="http://portainernas.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="1000">
-                <div class="service-icon-wrapper">
-                     <img src="https://iconduck.com/icons/252989/portainer" alt="Portainer NAS" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Portainer NAS</h3>
-                    <p>Making Docker container management easy.</p>
-                </div>
-            </a>
-            <a href="http://qbittorrent.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="1100">
-                <div class="service-icon-wrapper">
-                     <img src="https://iconduck.com/icons/61085/qbittorrent" alt="qBittorrent" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>qBittorrent</h3>
-                    <p>A free and reliable P2P BitTorrent client.</p>
-                </div>
-            </a>
-            <a href="http://readarr.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="1200">
-                <div class="service-icon-wrapper">
-                     <img src="https://wiki.servarr.com/readarr/img/readarr_logo.svg" alt="Readarr" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Readarr</h3>
-                    <p>An ebook and audiobook collection manager.</p>
-                </div>
-            </a>
-            <a href="http://sonarr.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="1300">
-                <div class="service-icon-wrapper">
-                     <img src="https://iconduck.com/icons/253013/sonarr" alt="Sonarr" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Sonarr</h3>
-                    <p>A PVR for Usenet and BitTorrent users.</p>
-                </div>
-            </a>
-            <a href="http://prowlarr.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="1400">
-                <div class="service-icon-wrapper">
-                     <img src="https://iconduck.com/icons/252994/prowlarr" alt="Prowlarr" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>Prowlarr</h3>
-                    <p>An indexer manager/proxy built on the popular arr .net/reactjs base stack.</p>
-                </div>
-            </a>
-            <a href="http://sabnzbd.tophertek.com" target="_blank" class="service-card" data-aos="fade-up" data-aos-delay="1500">
-                <div class="service-icon-wrapper">
-                     <img src="https/iconduck.com/icons/253004/sabnzbd" alt="SABnzbd" class="service-icon">
-                </div>
-                <div class="service-content">
-                    <h3>SABnzbd</h3>
-                    <p>The automated Usenet download tool.</p>
-                </div>
-            </a>
-        </div>
+    <main class="dashboard-container" style="text-align:center;padding:80px 20px;">
+        <h1>TopherTek <span>Private Dashboard</span></h1>
+        <p style="max-width:560px;margin:16px auto 28px;line-height:1.6;">
+            This dashboard is restricted to authorized Tailscale connections.
+            Public access and service metadata are disabled on the public website.
+        </p>
+        <a href="https://tophertek.tail9947d8.ts.net/" style="display:inline-block;padding:12px 24px;border:1px solid #00ff88;color:#00ff88;text-decoration:none;border-radius:6px;font-weight:bold;">
+            Open Private Dashboard (Tailscale Required)
+        </a>
     </main>
-
     <div id="footer"></div>
-
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-        AOS.init({ offset: 0 });
-    </script>
     <script src="/js/matrix.js"></script>
     <script src="/js/utils.js"></script>
-    <script src="/js/api.js"></script>
-    <script src="/js/ui.js"></script>
-    <script src="/js/tophertek.js"></script>
     <script src="/script.js"></script>
 </body>
 </html>
